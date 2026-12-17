@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=220&section=header&text=Manuel%20C%C3%A9spedes&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DAM%20%C2%B7%20CPR%20Cebem&descAlignY=57" width="100%" alt="Manuel Céspedes" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=Desarrollador+de+aplicaciones;App+developer;Android+%C2%B7+Web+%C2%B7+Backend" alt="Desarrollador de aplicaciones" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=Desarrollador+de+software;Software+developer;Android+%C2%B7+Web+%C2%B7+Backend" alt="Desarrollador de software" />
 
 </div>
 
