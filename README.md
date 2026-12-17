@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=220&section=header&text=Manuel%20C%C3%A9spedes&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DAM%20%40%20CPR%20Cebem&descAlignY=57" width="100%" alt="Manuel Céspedes" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=220&section=header&text=Manuel%20C%C3%A9spedes&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DAM%20%C2%B7%20CPR%20Cebem&descAlignY=57" width="100%" alt="Manuel Céspedes" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=Desarrollador+multiplataforma;Multiplatform+developer;Android+%C2%B7+Web+%C2%B7+Backend" alt="Desarrollador multiplataforma" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=600&lines=Desarrollador+de+aplicaciones;App+developer;Android+%C2%B7+Web+%C2%B7+Backend" alt="Desarrollador de aplicaciones" />
 
 </div>
 
@@ -43,7 +43,7 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=manuelcespedesrguez-ux&show_icons=true&hide_border=true&theme=radical" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelcespedesrguez-ux&layout=compact&hide=html,css,mdx&size_weight=0.5&count_weight=0.5" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelcespedesrguez-ux&layout=compact&hide=html,css,mdx&size_weight=0.5&count_weight=0.5&langs_count=10&hide_border=true&theme=radical" alt="Top languages" />
 
 </div>
 
