@@ -37,20 +37,13 @@
 |---|---|---|
 | 🥗 [**FuelLog**](https://github.com/manuelcespedesrguez-ux/FuelLog) | App para registrar calorías, macros y peso | Calorie, macro and weight tracker |
 | 🌍 [**Adivina la bandera**](https://github.com/manuelcespedesrguez-ux/Juego-Adivinar-Banderas) | Juego web de adivinar banderas | Web flag-guessing game |
-| 📱 [**Android Studio**](https://github.com/manuelcespedesrguez-ux/AndroidStudio) | Apps Android en Kotlin y Java | Android apps in Kotlin and Java |
-| 🎨 [**Interfaces**](https://github.com/manuelcespedesrguez-ux/Interfaces) | Desarrollo de interfaces | UI development |
-| 🗄️ [**Acceso a datos**](https://github.com/manuelcespedesrguez-ux/AccesoADatos) | Persistencia y datos con Java | Data access with Java |
-| ⚙️ [**PSP**](https://github.com/manuelcespedesrguez-ux/PSP) | Programación de servicios y procesos | Services and processes programming |
-| 🏢 [**Gestión empresarial**](https://github.com/manuelcespedesrguez-ux/Gestion-Empresarial) | Proyectos con Astro, Python y JS | Projects with Astro, Python and JS |
-| 🐳 [**Docker**](https://github.com/manuelcespedesrguez-ux/Docker) | Prácticas con Docker | Docker exercises |
-| 🧩 [**Afondamento**](https://github.com/manuelcespedesrguez-ux/Afondamento) | Ejercicios en Java | Java exercises |
 
 ## 📊 Stats
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=manuelcespedesrguez-ux&show_icons=true&hide_border=true&theme=radical" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelcespedesrguez-ux&layout=compact&langs_count=10&hide_border=true&theme=radical" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelcespedesrguez-ux&layout=compact&hide=html,css,mdx&size_weight=0.5&count_weight=0.5" alt="Top languages" />
 
 </div>
 
